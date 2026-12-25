@@ -1,0 +1,105 @@
+LOAFOS FREEWARE LICENCE
+
+Copyright (c) 2026 The makers of LoafOS. All rights reserved.
+
+This licence is for LoafOS: the programs, disks, cartridges, games, tunes,
+guide and other files in this package. By using LoafOS you agree to it. LoafOS
+Bridge is a separate product with its own licence.
+
+1. WHAT YOU MAY DO
+
+   - Use LoafOS for free, on as many computers as you like.
+   - Make copies for yourself, on any kind of disk, cartridge or drive.
+   - Share the complete, unchanged package for free, with this licence in it.
+   - Show it in videos, streams, photos and reviews, also paid ones.
+
+2. YOUR OWN WORK IS YOURS
+
+   Documents, pictures, tunes, demos, programs and apps that you make with
+   LoafOS belong to you. You may do with them what you like, also sell them.
+
+   This includes the parts of LoafOS that end up in your work because LoafOS
+   put them there, such as the player in a tune or demo that you export, and
+   the header, template and definitions that an app needs to run on LoafOS.
+   You may write and share apps for LoafOS without asking.
+
+3. WHAT YOU MAY NOT DO
+
+   - Sell or rent LoafOS, or put it in something that you sell. For a copy on a
+     physical disk or cartridge you may not ask money either.
+   - Share changed versions of LoafOS, or parts of it by themselves.
+   - Use the name LoafOS for something else, or in a way that suggests that the
+     makers of LoafOS are behind your product. You may say that something works
+     with LoafOS.
+   - Remove or change this licence or the notices in it.
+
+4. CRACKING IS STRICTLY PROHIBITED
+
+   You may not crack LoafOS or help others to do so. That means:
+
+   - no making or spreading of cracked or altered copies, or of patches for
+     that purpose;
+   - no removing or getting around any protection, now or in a later version;
+   - no reverse engineering, decompiling or disassembling, except where the law
+     gives you that right and does not let a licence take it away.
+
+5. PARTS MADE BY OTHERS
+
+   The Windows program loafos-send.exe contains parts of the Go programming
+   language. They are under their own licence, which is at the end of this
+   file. Nothing in this licence limits your rights to those parts.
+
+6. NO WARRANTY
+
+   LoafOS is provided "AS IS", without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, title and noninfringement. You use it at
+   your own risk.
+
+7. NO LIABILITY
+
+   To the fullest extent that the law allows, the authors and copyright holders
+   are not liable for any claim, damages or other liability, whether in
+   contract, tort or otherwise, arising from LoafOS or its use. That includes
+   lost data or income, damaged disks, USB sticks or equipment, and content that
+   comes from others.
+
+8. OTHER TERMS
+
+   No support, updates or new versions are promised. This licence ends if you
+   break it. You must then stop using LoafOS and delete your copies. Sections 2
+   and 5 to 8 stay in force.
+
+   This licence does not take away rights that the law gives you and that
+   cannot be given up. If a part of it is not valid, the rest stays in force.
+
+======================================================================
+loafos-send.exe contains parts of the Go programming language
+
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
